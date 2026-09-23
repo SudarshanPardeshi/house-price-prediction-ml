@@ -1,5 +1,15 @@
 # 🏠 House Price Prediction ML Project
 
+🌐 **Live Application:**  
+https://house-price-prediction-ml-neaendewmj7jlbffboau4a.streamlit.app/
+
+**Development Period:** April 2026 – May 2026
+
+**Project Focus:** End-to-end regression modeling, feature engineering, model evaluation, Streamlit application development, FastAPI integration, and Docker-based deployment.
+
+---
+
+
 ## 📌 Project Overview
 
 This project predicts residential house prices using Machine Learning techniques on the Ames Housing Dataset.
